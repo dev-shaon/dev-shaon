@@ -46,8 +46,8 @@ Passionate about creating products that provide great user experiences.
 | Application | Platform | Status |
 | ------------ | -------- | ------ |
 | 🏋️ **RepUp – Every Rep Counts** | 🍎 App Store | ✅ Live |
-| 🌾 **Farmers Doorstep** | 🍎 App Store | ✅ Live |
-| 🌾 **Farmers Doorstep** | 🤖 Google Play | ✅ Live |
+| 🦌 **Deer Farmers Doorstep** | 🍎 App Store | ✅ Live |
+| 🦌 **Deer Farmers Doorstep** | 🤖 Google Play | ✅ Live |
 
 ### 📥 RepUp
 <a href="https://apps.apple.com/us/app/repup-every-rep-counts/id6759552549">
