@@ -15,7 +15,6 @@ Passionate about creating products that provide great user experiences.
 ---
 
 ## 🚀 About Me
-
 - 📱 Flutter Developer with a focus on **Clean Architecture**
 - 🎯 Passionate about building high-performance mobile apps
 - ⚡ Love writing clean, maintainable, and scalable code
@@ -25,7 +24,6 @@ Passionate about creating products that provide great user experiences.
 ---
 
 ## 🌍 Connect With Me
-
 <p align="left">
 <a href="https://facebook.com/shaon.das.000"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
 <a href="https://instagram.com/shaon0022"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
@@ -37,11 +35,8 @@ Passionate about creating products that provide great user experiences.
 ---
 
 # 💻 Tech Stack
-
 <p align="left">
-
 <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,git,github,figma,photoshop,illustrator,vscode,androidstudio"/>
-
 </p>
 
 ---
@@ -51,21 +46,25 @@ Passionate about creating products that provide great user experiences.
 | Application | Platform | Status |
 | ------------ | -------- | ------ |
 | 🏋️ **RepUp – Every Rep Counts** | 🍎 App Store | ✅ Live |
-| 🌾 **Farmers Doorstep** | 🍎 App Store | 🚧 Coming Soon |
-| 🌾 **Farmers Doorstep** | 🤖 Google Play | 🚧 Coming Soon |
+| 🌾 **Farmers Doorstep** | 🍎 App Store | ✅ Live |
+| 🌾 **Farmers Doorstep** | 🤖 Google Play | ✅ Live |
 
 ### 📥 RepUp
-
 <a href="https://apps.apple.com/us/app/repup-every-rep-counts/id6759552549">
 <img src="https://img.shields.io/badge/Download_on_the-App_Store-black?style=for-the-badge&logo=apple"/>
 </a>
 
----
+### 📥 Farmers Doorstep
+<a href="https://apps.apple.com/us/app/deer-farmers-doorstep/id6786233820">
+<img src="https://img.shields.io/badge/Download_on_the-App_Store-black?style=for-the-badge&logo=apple"/>
+</a>
+<a href="https://play.google.com/store/apps/details?id=com.farmerDoorStep.app">
+<img src="https://img.shields.io/badge/GET_IT_ON-Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white"/>
+</a>
 
 ---
 
 # 📈 GitHub Analytics
-
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=dev-shaon&theme=tokyonight&hide_border=true&border_radius=8" alt="GitHub Streak" />
 </p>
@@ -76,7 +75,6 @@ Passionate about creating products that provide great user experiences.
 </p>
 
 <h3 align="center">📊 Activity Metrics</h3>
-
 <p align="center">
   <img src="https://img.shields.io/badge/Total_Commits-600+-7928CA?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/PRs_Merged-95%25-FF0080?style=for-the-badge&logo=github&logoColor=white"/>
@@ -84,10 +82,8 @@ Passionate about creating products that provide great user experiences.
 </p>
 
 ---
----
 
 ## ⚙️ Current Focus
-
 ```text
 📱 Flutter Development
 🧩 Clean Architecture
@@ -101,13 +97,10 @@ Passionate about creating products that provide great user experiences.
 ---
 
 ## 💬 Favorite Quote
-
 > *"First, solve the problem. Then, write the code."* — John Johnson
 
 ---
 
 <p align="center">
-
 ⭐ If you like my work, consider giving a star to my repositories.
-
 </p>
