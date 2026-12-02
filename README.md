@@ -70,7 +70,7 @@ currently_exploring: Advanced Flutter & Backend Integrations
 </td>
 </tr>
 <tr>
-<td rowspan="2">🌾 <b>Farmers Doorstep</b></td>
+<td rowspan="2">🌾 <b>Deer Farmers Doorstep</b></td>
 <td align="center">🍎 App Store</td>
 <td align="center">✅ Live</td>
 <td align="center">
