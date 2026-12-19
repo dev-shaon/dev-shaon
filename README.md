@@ -20,7 +20,7 @@ I build **fast, scalable, and beautiful** mobile applications with Flutter — f
 
 ```yaml
 name: Shaon Das
-role: Flutter Developer
+role: Flutter developer | MOBILE APP DEVELOPER
 focus: Clean Architecture · Cross-Platform Apps
 believes_in: "First, solve the problem. Then, write the code."
 currently_exploring: Advanced Flutter & Backend Integrations
