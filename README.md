@@ -1,51 +1,36 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0e75b6,50:0b9ed9,100:00c6ff&height=260&section=header&text=Shaon%20Das&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Flutter%20Developer%20%E2%80%A2%20Clean%20Architecture%20%E2%80%A2%20Cross-Platform%20Apps&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:00c6ff&height=200&section=header&text=Shaon%20Das&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Flutter%20Developer%20%7C%20Clean%20Architecture%20%7C%20Cross-Platform%20Apps&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://github.com/dev-shaon">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=00C6FF&center=true&vCenter=true&width=720&height=50&lines=Building+fast%2C+scalable+%26+beautiful+apps;Flutter+%7C+Dart+%7C+Clean+Architecture;From+concept+to+App+Store+%26+Google+Play;First%2C+solve+the+problem.+Then%2C+write+the+code." alt="Typing animation" />
+<img src="https://komarev.com/ghpvc/?username=dev-shaon&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
 </a>
-
-<br/>
-
-<a href="https://github.com/dev-shaon"><img src="https://komarev.com/ghpvc/?username=dev-shaon&label=Profile%20Views&color=0e75b6&style=for-the-badge" /></a>
-<img src="https://img.shields.io/badge/Available_for-Freelance-00c6ff?style=for-the-badge&logo=upwork&logoColor=white" />
+<img src="https://img.shields.io/badge/Available_for-Freelance-00c6ff?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Based_in-Bangladesh-0e75b6?style=for-the-badge&logo=googlemaps&logoColor=white" />
 
 </div>
+
+<br/>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="5px">
 
 ## 🧭 About Me
 
-I build **fast, scalable, and beautiful** mobile applications with Flutter, from concept all the way to App Store and Google Play deployment.
-
-<table width="100%">
-<tr>
-<td width="55%" valign="top">
-
-- 📱 Flutter Developer specializing in **Clean Architecture**
-- ⚡ Obsessed with clean, maintainable, scalable code
-- 🎨 Deep focus on UI/UX and buttery-smooth experiences
-- 🚀 Ships production apps to **App Store** and **Google Play**
-- 🌱 Currently exploring advanced backend integrations
-
-</td>
-<td width="45%" valign="top">
+I build **fast, scalable, and beautiful** mobile applications with Flutter — from concept to App Store & Google Play deployment.
 
 ```yaml
 name: Shaon Das
-role: Flutter Developer
-focus:
-  - Clean Architecture
-  - Cross-Platform Apps
-exploring: Advanced Flutter & Backend
-motto: "Solve the problem first."
+role: Flutter Developer | MOBILE APP DEVELOPER
+focus: Clean Architecture · Cross-Platform Apps
+believes_in: "First, solve the problem. Then, write the code."
+currently_exploring: Advanced Flutter & Backend Integrations
 ```
 
-</td>
-</tr>
-</table>
+- 📱 &nbsp;Flutter Developer specializing in **Clean Architecture**
+- ⚡ &nbsp;Obsessed with clean, maintainable, scalable code
+- 🎨 &nbsp;Deep focus on UI/UX and buttery-smooth user experiences
+- 🚀 &nbsp;Ships production apps to both **App Store** and **Google Play**
+- 🌱 &nbsp;Currently exploring advanced backend integrations
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="5px">
 
@@ -77,7 +62,7 @@ motto: "Solve the problem first."
 <th align="center">Link</th>
 </tr>
 <tr>
-<td>🏋️ <b>RepUp: Every Rep Counts</b></td>
+<td>🏋️ <b>RepUp — Every Rep Counts</b></td>
 <td align="center">🍎 App Store</td>
 <td align="center">✅ Live</td>
 <td align="center">
@@ -105,14 +90,19 @@ motto: "Solve the problem first."
 
 <div align="center">
 
+**📥 RepUp — Every Rep Counts**
+
 <a href="https://apps.apple.com/us/app/repup-every-rep-counts/id6759552549">
-<img src="https://img.shields.io/badge/RepUp-Download_on_the_App_Store-black?style=for-the-badge&logo=apple"/>
+<img src="https://img.shields.io/badge/Download_on_the-App_Store-black?style=for-the-badge&logo=apple"/>
 </a>
+
+**📥 Farmers Doorstep**
+
 <a href="https://apps.apple.com/us/app/deer-farmers-doorstep/id6786233820">
-<img src="https://img.shields.io/badge/Farmers_Doorstep-App_Store-black?style=for-the-badge&logo=apple"/>
+<img src="https://img.shields.io/badge/Download_on_the-App_Store-black?style=for-the-badge&logo=apple"/>
 </a>
 <a href="https://play.google.com/store/apps/details?id=com.farmerDoorStep.app">
-<img src="https://img.shields.io/badge/Farmers_Doorstep-Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white"/>
+<img src="https://img.shields.io/badge/GET_IT_ON-Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white"/>
 </a>
 
 </div>
@@ -128,18 +118,11 @@ motto: "Solve the problem first."
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=dev-shaon&theme=tokyonight&hide_border=true&border_radius=10" width="70%"/>
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dev-shaon&theme=tokyo-night&hide_border=true&area=true&radius=10&bg_color=1a1b27&color=00c6ff&line=0e75b6&point=ffffff" width="95%"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=dev-shaon&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" width="95%"/>
-
-<br/>
+<br/><br/>
 
 ![Commits](https://img.shields.io/badge/Total_Commits-600+-7928CA?style=for-the-badge&logo=git&logoColor=white)
 ![PRs](https://img.shields.io/badge/PRs_Merged-95%25-FF0080?style=for-the-badge&logo=github&logoColor=white)
+![Quality](https://img.shields.io/badge/Code_Quality-Clean-00DF89?style=for-the-badge&logo=flutter&logoColor=white)
 
 </div>
 
@@ -147,16 +130,16 @@ motto: "Solve the problem first."
 
 ## ⚙️ Current Focus
 
-<table width="100%">
+<table>
 <tr>
-<td align="center">📱<br/><b>Flutter Development</b></td>
-<td align="center">🧩<br/><b>Clean Architecture</b></td>
-<td align="center">🚀<br/><b>Performance Optimization</b></td>
+<td>📱 Flutter Development</td>
+<td>🧩 Clean Architecture</td>
+<td>🚀 Performance Optimization</td>
 </tr>
 <tr>
-<td align="center">🎨<br/><b>Modern UI/UX</b></td>
-<td align="center">🔗<br/><b>REST API Integration</b></td>
-<td align="center">💳<br/><b>In-App Purchases & Subscriptions</b></td>
+<td>🎨 Modern UI/UX</td>
+<td>🔗 REST API Integration</td>
+<td>💳 In-App Purchases & Subscriptions</td>
 </tr>
 <tr>
 <td colspan="3" align="center">🍎 App Store &nbsp;&&nbsp; 🤖 Google Play Deployment</td>
@@ -175,12 +158,16 @@ motto: "Solve the problem first."
 <a href="https://youtube.com/@DAS.1.2"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
 <a href="mailto:shaondas675@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-<br/><br/>
+</div>
+
+<br/>
+
+<div align="center">
 
 > *"First, solve the problem. Then, write the code."* — John Johnson
 
-⭐ If you like my work, consider giving a star to my repositories.
+⭐ &nbsp;If you like my work, consider giving a star to my repositories.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:0b9ed9,100:0e75b6&height=120&section=footer&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0e75b6&height=100&section=footer" width="100%"/>
 
 </div>
